@@ -1,0 +1,3 @@
+# HollowNeedle has no third-party dependencies: it is standard library only.
+# This file exists so the install path is explicit and `pip install -r
+# requirements.txt` stays a no-op success.

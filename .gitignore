@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Local HollowNeedle data (the swatch log lives in ~/.hollowneedle, never here)
+.hollowneedle/
+swatches.json
