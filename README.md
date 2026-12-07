@@ -102,7 +102,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Folder layout: `tests/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Built in Full-stack app (23 files). Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+Folder layout: `tests/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Built in Full-stack app (13 files). Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
